@@ -1,9 +1,9 @@
 {
   "schema": 3,
   "authPolicy": "existing-client-ui-gate-public-data",
-  "version": "180bb9c0913fea0dea6d8769ef6e38f53a094399c65d3e312098e62e99ebe8f2",
-  "cutoff": "2026-12-05",
-  "validThrough": "2026-12-11",
+  "version": "acb8ae061a984e60b8c6267be70e9a7e1f688b033bf0489cacf23af51e9d94b7",
+  "cutoff": "2026-12-10",
+  "validThrough": "2026-12-16",
   "files": {
     "predictor": {
       "path": "predictor.eb21d9a23fa1e3026097792832ef396e6d3ed12626296a711db6b53b6b78ed0b.js",
@@ -26,8 +26,8 @@
       "sha256": "5b73578c4e3cb79fbed28d6140e715a8b4f4884684d28ac87dbcdd476a74ef99"
     },
     "planning": {
-      "path": "planning.c16512aef233a147b4e6c0c7a6b76d235ba7e5978687f54c978f61af1fa75f77.json.gz",
-      "sha256": "c16512aef233a147b4e6c0c7a6b76d235ba7e5978687f54c978f61af1fa75f77"
+      "path": "planning.47ab86ff965c9ad30a708cbf488b4a215b5755626f7661caac19bb79bbca4f4a.json.gz",
+      "sha256": "47ab86ff965c9ad30a708cbf488b4a215b5755626f7661caac19bb79bbca4f4a"
     }
   },
   "shellSha256": "ce2f3f230b729796b63ea3d6f50abbfe6c14215876e0b0bdfb92ce91e50effc9",

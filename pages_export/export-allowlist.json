@@ -11,7 +11,7 @@
     "classification": "APPROVED PUBLIC DERIVED PLANNING DATA",
     "scope": "Current selectable roster; complete latest-visit historical crew display",
     "employeeCount": 60,
-    "storeCount": 882,
+    "storeCount": 884,
     "exposed": [
       "Current employee display names and opaque package keys",
       "Current employee speed, evidence, recent weekly hours and residual summaries",
@@ -48,7 +48,7 @@
     },
     {
       "path": "release.json",
-      "sha256": "f7e4a2acd4e9209949f343a232bf5b5c4ecf361fbaf065bc9bf6bb67e9879677"
+      "sha256": "3c74c27ac6bb6842d8542d65eebfba9c57788ddf8d00067ebb7fdc2a7e4d8456"
     },
     {
       "path": "predictor.eb21d9a23fa1e3026097792832ef396e6d3ed12626296a711db6b53b6b78ed0b.js",
@@ -71,8 +71,8 @@
       "sha256": "5b73578c4e3cb79fbed28d6140e715a8b4f4884684d28ac87dbcdd476a74ef99"
     },
     {
-      "path": "planning.c16512aef233a147b4e6c0c7a6b76d235ba7e5978687f54c978f61af1fa75f77.json.gz",
-      "sha256": "c16512aef233a147b4e6c0c7a6b76d235ba7e5978687f54c978f61af1fa75f77"
+      "path": "planning.47ab86ff965c9ad30a708cbf488b4a215b5755626f7661caac19bb79bbca4f4a.json.gz",
+      "sha256": "47ab86ff965c9ad30a708cbf488b4a215b5755626f7661caac19bb79bbca4f4a"
     },
     {
       "path": "export-allowlist.json",
