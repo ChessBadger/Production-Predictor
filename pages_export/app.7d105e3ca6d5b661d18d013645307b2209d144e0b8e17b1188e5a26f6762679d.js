@@ -1,4 +1,4 @@
-import {predictPlan,allocate,resolveNames,persistentDraft,migrateDraft,DurationModel,parseCrewText,formatOnsiteDuration,resolveSchedulePlan} from './planner.8091f53304eaa7fc1c5fc05d2e6d09a92017be810b46aca2926331f5dab7e41e.js';
+import {isModasAccount,predictPlan,allocate,resolveNames,persistentDraft,migrateDraft,DurationModel,parseCrewText,formatOnsiteDuration,resolveSchedulePlan} from './planner.9cbf3e4dccf1f4ac55e0cbffb53edb07e3795120da2d0935477ac99d022c398c.js';
 
 // Fail closed on damaged browser state, preserving the original text for recovery.
 export function parseSavedState(text){
@@ -193,7 +193,6 @@ document.body.innerHTML="\n\n<header><div><div class=\"eyebrow\">BADGER \u00b7 I
 
  }
 
- function isModasAccount(st){return /\b(?:kroger|mariano(?:[\u0027\u2019]s|s)?)\b/i.test(st?.name||'')}
 
  function stores(){const list=snapshot.stores.filter(s=>(!$('account').value||s.name.split(' / ')[0]===$('account').value)&&s.name.toLowerCase().includes($('storeFilter').value.toLowerCase()));options('store',list,'Choose a store');$('storeSearch').value=snapshot.stores.find(st=>st.key===$('store').value)?.name||'';$('storeCount').textContent=list.length+' stores available';summary()}
 
