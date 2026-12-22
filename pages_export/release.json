@@ -1,7 +1,7 @@
 {
   "schema": 3,
   "authPolicy": "existing-client-ui-gate-public-data",
-  "version": "2bf71ae0135b855cb14c13465ad1f4f14ee8a578672a30c8976a16f5837d434e",
+  "version": "f9a84216a894debca06d60e9b9b5d9dfeeabfd4fb7b5beb73345bae55994e2d3",
   "cutoff": "2026-12-22",
   "validThrough": "2026-12-28",
   "files": {
@@ -26,8 +26,8 @@
       "sha256": "5b73578c4e3cb79fbed28d6140e715a8b4f4884684d28ac87dbcdd476a74ef99"
     },
     "planning": {
-      "path": "planning.adb3b94ec5178427d785db4e4a4c206a5dbdd62c70d642eb5816ba335af4c06f.json.gz",
-      "sha256": "adb3b94ec5178427d785db4e4a4c206a5dbdd62c70d642eb5816ba335af4c06f"
+      "path": "planning.6f5396b0d2edc3dcb76bec924a53638aa5b999ba12ef9c20a50fbc1c75606592.json.gz",
+      "sha256": "6f5396b0d2edc3dcb76bec924a53638aa5b999ba12ef9c20a50fbc1c75606592"
     }
   },
   "shellSha256": "ce2f3f230b729796b63ea3d6f50abbfe6c14215876e0b0bdfb92ce91e50effc9",
